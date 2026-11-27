@@ -1,0 +1,1 @@
+@media (width>=1041px){.signatures .product-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.signatures .product-copy h3{font-size:clamp(21px,1.95vw,27px)}}@media (width>=721px) and (width<=1040px){.signatures .product-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.signatures .product-card{grid-column:span 2}.signatures .product-card:nth-child(4){grid-column:2/span 2}}
